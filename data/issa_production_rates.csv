@@ -1,0 +1,11 @@
+area_type,task_description,unit,rate_low,rate_typical,rate_high,notes
+Open Office (Carpet),Commercial backpack vacuuming unobstructed open office,sq_ft_per_hr,5500,7500,10000,Higher rate assumes wide-area commercial upright or backpack unit
+Cubicle Office (Medium Density),General routine office cleaning (trash + dust + vacuum),sq_ft_per_hr,2500,3500,4500,Varies by desk clutter and cable obstructions
+Hard Floor (VCT/LVP),Dust mopping unobstructed corridor (36-inch dust mop),sq_ft_per_hr,12000,16000,20000,Pre-sweep prior to damp mopping
+Hard Floor (VCT/LVP),Damp mopping with microfiber flat mop or loop mop,sq_ft_per_hr,3000,4500,6000,Includes neutral cleaner dilution and wringing
+Medical / Dental Clinic,Full exam room disinfection and clinical surface wipe,sq_ft_per_hr,1400,2000,2600,Requires EPA List N dwell time (3 to 10 minutes)
+Restroom Fixtures,Clean and disinfect toilet/urinal/sink/mirror per fixture,minutes_per_fixture,2.5,3.5,5.0,Count each toilet/urinal/sink as 1 fixture
+Breakroom / Kitchenette,Sanitize counters/sink/microwave exterior and damp mop,sq_ft_per_hr,1500,2200,3000,Heavy grease or coffee-bar areas sit near low end
+Lobby & Glass Entry,Spot-clean entry doors/glass and vacuum walk-off mats,sq_ft_per_hr,3500,5000,6500,High seasonal mud/salt load reduces rate
+Warehouse / Light Industrial,Dry sweep and scrub aisle concrete (walk-behind auto scrubber),sq_ft_per_hr,10000,15000,22000,Depends on aisle width and turning radius
+Residential Deep Clean,First-time heavy-soil residential home cleaning,sq_ft_per_hr,250,375,500,Includes baseboards and heavy kitchen/bath buildup

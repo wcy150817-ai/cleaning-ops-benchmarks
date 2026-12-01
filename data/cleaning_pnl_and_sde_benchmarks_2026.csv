@@ -1,0 +1,14 @@
+segment,metric_category,metric_name,low_benchmark,typical_benchmark,high_benchmark,unit,reference_notes
+Residential W-2 Cleaning,Schedule C P&L,Loaded Field Payroll (Wages + FICA/FUTA/SUTA/WC),40.0,45.0,50.0,pct_of_revenue,Includes employer taxes and workers comp
+Commercial Janitorial,Schedule C P&L,Loaded Field Payroll (Wages + Burden),48.0,53.0,58.0,pct_of_revenue,Higher labor share offset by recurring multi-year contracts
+All Cleaning Services,Schedule C P&L,Direct Cleaning Supplies & Chemicals (Line 22),2.5,3.8,5.0,pct_of_revenue,Above 6% typically signals over-pouring or theft
+All Cleaning Services,Schedule C P&L,Vehicle Fuel & Mileage (Line 9),3.0,4.5,6.0,pct_of_revenue,Use IRS standard mileage OR actual expenses (never both)
+All Cleaning Services,Schedule C P&L,Liability Bond & Commercial Insurance (Line 15),1.5,3.5,4.5,pct_of_revenue,Higher for commercial high-rise or medical contracts
+Residential W-2 Cleaning,Schedule C P&L,Net Operating Profit Margin (Pre-Tax),15.0,22.0,28.0,pct_of_revenue,After paying field staff and fixed overhead
+Commercial Janitorial,Schedule C P&L,Net Operating Profit Margin (Pre-Tax),10.0,16.0,22.0,pct_of_revenue,Scales with multi-account route density
+Dry Cleaner (<$100k SDE),M&A Valuation,SDE Valuation Multiple,1.40,1.65,1.80,x_SDE,Single owner-operated shop; often requires seller note
+Dry Cleaner ($100k-$250k SDE),M&A Valuation,SDE Valuation Multiple,1.90,2.20,2.50,x_SDE,Typical independent plant; SBA 7(a) eligible if ESA clean
+Dry Cleaner ($250k-$500k SDE),M&A Valuation,SDE Valuation Multiple,2.50,2.90,3.50,x_SDE,Route-heavy or hub-and-spoke multi-store operation
+Dry Cleaner ($500k+ EBITDA),M&A Valuation,EBITDA Valuation Multiple,3.50,4.00,4.50,x_EBITDA,Full management layer in place
+Dry Cleaner (All Plants),M&A Valuation,Annual Gross Revenue Cross-Check Multiple,0.50,0.65,0.80,x_Revenue,Secondary sanity check; earnings multiple governs closing price
+Dry Cleaner (All Plants),M&A Valuation,Healthy Occupancy / Rent-to-Revenue Ratio,6.0,10.0,12.0,pct_of_revenue,Rent >15% or lease <3 yrs compresses exit multiple
