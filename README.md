@@ -2,7 +2,7 @@
 
 [![Verify Benchmarks & Formulas](https://github.com/wcy150817-ai/cleaning-ops-benchmarks/actions/workflows/ci.yml/badge.svg)](https://github.com/wcy150817-ai/cleaning-ops-benchmarks/actions/workflows/ci.yml)
 
-Open, machine-readable CSV reference tables and zero-dependency Python 3.9+ formulas for commercial janitorial bidding, chemical dilution safety, exterior soft-wash batching, inventory par-level control, Schedule C bookkeeping ratios, and Main Street dry cleaner SDE valuation.
+Open, machine-readable CSV reference tables and zero-dependency Python 3.10+ formulas for commercial janitorial bidding, chemical dilution safety, exterior soft-wash batching, inventory par-level control, Schedule C bookkeeping ratios, and Main Street dry cleaner SDE valuation.
 
 Interactive browser companions (no login required) are hosted at **[PureWear Space Calculators](https://tool.purewearspace.com/)**.
 
@@ -41,7 +41,7 @@ Every row across all 7 CSV files includes a controlled `source_basis` value so d
 
 ---
 
-## Quick Start (Python 3.9+, Standard Library Only)
+## Quick Start (Python 3.10+, Standard Library Only)
 
 All 7 functions in `python/cleaning_math.py` enforce finite numeric bounds and raise `ValueError` on invalid, negative, `NaN`, or non-positive earnings inputs.
 
