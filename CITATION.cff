@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+type: dataset
+message: "If you use these custodial math formulas or open benchmark CSV datasets in your research, software, or operational documentation, please cite this repository."
+title: "Cleaning Operations Benchmarks & Custodial Math (2026 Open Dataset)"
+version: "1.1.0"
+date-released: "2026-12-07"
+license: MIT
+repository-code: "https://github.com/wcy150817-ai/cleaning-ops-benchmarks"
+url: "https://tool.purewearspace.com/"
+authors:
+  - name: "PureWear Space Research & Operations Desk"
+keywords:
+  - janitorial-operations
+  - commercial-cleaning
+  - chemical-dilution
+  - osha-hazcom
+  - soft-wash
+  - schedule-c-accounting
+  - sde-valuation

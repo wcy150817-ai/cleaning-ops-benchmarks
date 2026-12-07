@@ -1,0 +1,16 @@
+segment,metric_category,metric_name,low_benchmark,typical_benchmark,high_benchmark,unit,source_basis,reference_notes
+Residential W-2 Cleaning,Schedule C P&L,Loaded Field Payroll (Wages + FICA/FUTA/SUTA/WC),40.0,45.0,50.0,pct_of_revenue,industry_planning_range,Includes employer payroll taxes and workers compensation
+Commercial Janitorial,Schedule C P&L,Loaded Field Payroll (Wages + Burden),48.0,53.0,58.0,pct_of_revenue,industry_planning_range,Higher labor share offset by recurring multi-year contracts
+All Cleaning Services,Schedule C P&L,Core Direct Chemicals Microfiber & PPE (Account 5210 / Line 22),1.8,2.6,3.5,pct_of_revenue,industry_planning_range,Metered concentrates microfiber and PPE only; excludes resold client paper/liners
+All Cleaning Services,Schedule C P&L,Broad Job Supplies & Minor Tools (Line 22 incl. bags & consumables),2.5,3.8,5.0,pct_of_revenue,industry_planning_range,Includes chemicals microfiber PPE vacuum bags and minor tools under $2500 Safe Harbor
+All Cleaning Services,Schedule C P&L,Vehicle Fuel & Mileage (Line 9),3.0,4.5,6.0,pct_of_revenue,regulatory_and_planning_range,2026 IRS standard business mileage: $0.725/mi Jan-Jun (Notice 2026-10) and $0.760/mi Jul-Dec (Announcement 2026-11)
+All Cleaning Services,Schedule C P&L,Liability Bond & Commercial Insurance (Line 15),1.5,3.5,4.5,pct_of_revenue,industry_planning_range,Higher for commercial high-rise or medical contracts
+Residential W-2 Cleaning,Schedule C P&L,Net Operating Profit Margin (Pre-Tax),15.0,22.0,28.0,pct_of_revenue,industry_planning_range,After paying field staff and fixed overhead
+Commercial Janitorial,Schedule C P&L,Net Operating Profit Margin (Pre-Tax),10.0,16.0,22.0,pct_of_revenue,industry_planning_range,Scales with multi-account route density
+Dry Cleaner (<$100k SDE),M&A Valuation,SDE Valuation Multiple,1.40,1.65,1.80,x_SDE,brokerage_market_range,Single owner-operated shop; often requires seller note
+Dry Cleaner ($100k-$250k SDE),M&A Valuation,SDE Valuation Multiple,1.90,2.20,2.50,x_SDE,brokerage_market_range,Typical independent plant; SBA 7(a) eligible if ESA clean
+Dry Cleaner ($250k-$500k SDE),M&A Valuation,SDE Valuation Multiple,2.50,2.90,3.50,x_SDE,brokerage_market_range,Route-heavy or hub-and-spoke multi-store operation
+Dry Cleaner ($500k+ SDE),M&A Valuation,SDE Valuation Multiple,3.10,3.50,4.00,x_SDE,brokerage_market_range,Large owner-operator multi-plant SDE tier; distinct from manager-run EBITDA tier
+Dry Cleaner ($500k+ EBITDA),M&A Valuation,EBITDA Valuation Multiple,3.50,4.00,4.50,x_EBITDA,brokerage_market_range,Full management layer in place (apply to EBITDA not SDE)
+Dry Cleaner (All Plants),M&A Valuation,Annual Gross Revenue Cross-Check Multiple,0.50,0.65,0.80,x_Revenue,brokerage_market_range,Secondary sanity check; earnings multiple governs closing price
+Dry Cleaner (All Plants),M&A Valuation,Healthy Occupancy / Rent-to-Revenue Ratio,6.0,10.0,12.0,pct_of_revenue,brokerage_market_range,Rent >15% or lease <3 yrs compresses exit multiple

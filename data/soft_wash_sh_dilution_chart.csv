@@ -1,0 +1,12 @@
+mix_id,stock_sh_pct,target_sh_pct,tank_gal,sh_gal,water_gal,surfactant_oz,surface_application,source_basis,application_notes
+SW-125-50-10,12.5,1.0,50,4.00,46.00,50.0,Vinyl siding and painted stucco (light organic growth),contractor_field_range,Pre-wet surrounding plants thoroughly; rinse after 5-10 min dwell
+SW-125-50-15,12.5,1.5,50,6.00,44.00,50.0,Vinyl siding brick and soffits (moderate algae/mildew),contractor_field_range,Common house-wash strength; avoid allowing mix to dry on glass
+SW-125-50-20,12.5,2.0,50,8.00,42.00,50.0,Stucco masonry and heavy shaded siding,contractor_field_range,Verify paint stability on oxidized or dark-tinted surfaces first
+SW-125-50-25,12.5,2.5,50,10.00,40.00,50.0,Asphalt shingle roof algae treatment (ARMA lower bound),arma_technical_bulletin,Matches ARMA 50:50 household bleach (5%-6% NaOCl) & water dilution (~2.5%-3.0%); low-pressure spray 15-20 min dwell gentle rinse
+SW-125-50-30,12.5,3.0,50,12.00,38.00,50.0,Asphalt shingle roof algae treatment (ARMA upper bound),arma_technical_bulletin,Matches upper end of ARMA 50:50 household bleach (6% NaOCl) & water guidance; never use high-pressure nozzles on shingles
+SW-125-100-15,12.5,1.5,100,12.00,88.00,100.0,100-gal batch house wash (vinyl/brick),contractor_field_range,Exact C1V1=C2V2 scale-up at 1.0 fl oz surfactant per batch gallon
+SW-125-100-30,12.5,3.0,100,24.00,76.00,100.0,100-gal asphalt roof algae treatment (ARMA upper bound),arma_technical_bulletin,Low-pressure application only; saturate landscaping before during and after rinsing
+SW-125-100-40,12.5,4.0,100,32.00,68.00,100.0,Heavy moss/lichen roofs or concrete pre-treatment,contractor_field_range,Contractor field range exceeding ARMA 50:50 household bleach guideline; confirm shingle warranty limits
+SW-125-100-50,12.5,5.0,100,40.00,60.00,100.0,Severe concrete/stone organic staining post-treatment,contractor_field_range,Non-roof masonry/concrete field practice only; wear full PPE and eye protection
+SW-100-50-25,10.0,2.5,50,12.50,37.50,50.0,Asphalt shingle roof treatment using 10% pool chlorinator,arma_technical_bulletin,Exact C1V1=C2V2 equivalent of ARMA 2.5% target from 10% stock NaOCl
+SW-100-50-40,10.0,4.0,50,20.00,30.00,50.0,Heavy concrete/stone organic staining from 10% stock,contractor_field_range,Contractor field range for masonry/flatwork; neutralize runoff near turf
